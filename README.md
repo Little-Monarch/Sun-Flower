@@ -26,3 +26,7 @@ An interactive 3D WebGL particle and line-art sunflower scene in a single HTML f
 ## Usage
 
 Open the HTML file directly in a browser, or serve it over a local static server.
+
+## Aperçu
+
+![Aperçu](Imgs/preview.png)
